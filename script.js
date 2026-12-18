@@ -13,8 +13,13 @@
     
 // });
 
-const button = document.querySelector('.companies__expand')
+const card = document.querySelectorAll('.hidden');
+const button = document.querySelector('.companies__button');
 
-button.addEventListener('click', () =>{
+button.addEventListener('click', function() {
+    card.forEach(item => {
+        item.classList.toggle('show');
+    });
+
     button.textContent = 'Скрыть';
-})
+});

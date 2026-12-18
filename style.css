@@ -62,7 +62,7 @@
     color: black;
 }
 
-.companies__expand{
+.companies__button{
     display: none;
     align-items: center;
     padding: 10px 16px 34px 16px;
@@ -72,6 +72,9 @@
 }
 
 @media (min-width: 768px) and (max-width:1119px) {
+.companies{
+    max-height: 100vh;
+}
 .swiper-wrapper{
     display: grid;
     grid-template-columns: repeat(3,1fr);
@@ -79,14 +82,28 @@
 
 .swiper-slide{
     width: auto;
+    
 }
 
-.companies__expand{
+.hidden{
+    display: none;
+
+}
+
+.show{
+    display: flex;
+}
+
+.companies__button{
     display: flex;
 }
 }
 
 @media (min-width: 1120px) {
+.companies{
+    max-height: 100vh;
+}
+
 .swiper-wrapper{
     display: grid;
     grid-template-columns: repeat(4,1fr);
@@ -96,7 +113,7 @@
     width: auto;
 }
 
-.companies__expand{
+.companies__button{
     display: flex;
 }
 }
