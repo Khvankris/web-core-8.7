@@ -97,6 +97,14 @@
 .companies__button{
     display: flex;
 }
+
+.button-arrow{
+    transition: transform 0.2s ease;
+}
+
+.button-arrow.active{
+    transform: rotate(180deg);
+}
 }
 
 @media (min-width: 1120px) {
@@ -115,5 +123,13 @@
 
 .companies__button{
     display: flex;
+}
+
+.button-arrow{
+    transition: transform 0.2s ease;
+}
+
+.button-arrow.active{
+    transform: rotate(180deg);
 }
 }
